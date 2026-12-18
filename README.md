@@ -72,8 +72,8 @@ You can reach out to us at any time for questions, issues, concerns, product ide
 
 - **[Discord Community](https://discord.gg/dynamic)** - Join our Discord community
 - **[X (Twitter)](https://twitter.com/dynamic_xyz)** - Send us a tweet or DM us any time
-- **Email** - Email us at hello@dynamic.xyz
-- **Founders** - Bug our founders at any point at founders@dynamic.xyz (tell us anything that's on your mind - the good and the bad)
+- **Email** - Email us at dynamic@fireblocks.com
+- **Founders** - Bug our founders at any point at dynamic@fireblocks.com (tell us anything that's on your mind - the good and the bad)
 
 ## 🤝 **Contributing**
 
